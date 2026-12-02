@@ -14,9 +14,9 @@
   srcname: cc-switch-cli-bin
   binname: cc-switch-cli-bin
   visiblename: cc-switch-cli-bin
-  version: 5.10.4
-  origversion: 5.10.4-2
-  status: outdated
+  version: 5.11.4
+  origversion: 5.11.4-1
+  status: newest
   summary: Cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI
   maintainers:
     - felinae98@aur
