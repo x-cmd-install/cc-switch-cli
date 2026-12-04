@@ -37,7 +37,7 @@ x install cc-switch-cli
 
 ## 流行度
 
-- **Star**: 5,657 · **Fork**: 536 · **开放 issue**: 350 · **贡献者**: 67
+- **Star**: 5,661 · **Fork**: 535 · **开放 issue**: 350 · **贡献者**: 67
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install cc-switch-cli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 22 | 11 | 12 | 1 | 21 |
-| last60d | 2026-10-03 | 5 | 49 | 16 | 31 | 10 | 58 |
-| 90d | 2026-09-03 | 6 | 62 | 16 | 49 | 14 | 71 |
-| last180d | 2026-06-05 | 23 | 99 | 31 | 151 | 39 | 368 |
-| 360d | 2025-12-07 | 67 | 154 | 35 | 293 | 54 | 798 |
-| last720d | 2024-12-12 | 71 | 154 | 35 | 296 | 54 | 1552 |
+| 30d | 2026-11-04 | 1 | 21 | 11 | 11 | 1 | 21 |
+| last60d | 2026-10-05 | 5 | 49 | 16 | 29 | 8 | 58 |
+| 90d | 2026-09-05 | 6 | 59 | 16 | 45 | 14 | 71 |
+| last180d | 2026-06-07 | 22 | 92 | 31 | 145 | 38 | 368 |
+| 360d | 2025-12-09 | 66 | 154 | 35 | 291 | 54 | 798 |
+| last720d | 2024-12-14 | 71 | 154 | 35 | 296 | 54 | 1552 |
 
 ## Release 资产
 
@@ -78,15 +78,6 @@ x install cc-switch-cli
 | [install.sh](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.11.4/install.sh) | 9.2 KiB | `other` |
 | [latest.json](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.11.4/latest.json) | 3.3 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/cc-switch-cli) 上共有 **6** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `5.11.4` | ✅ latest |
-| Nix unstable | `5.11.3` | ⚠️ outdated |
-
 ## 改进这些数据
 
 cc-switch-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `cc-switch-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -96,4 +87,4 @@ cc-switch-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T22:47:24Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T02:38:18Z._
