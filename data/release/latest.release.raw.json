@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 8488635,
       "digest": "sha256:ae574705672f97ca7d5472a60ef8f6663cc242c08492d835094e62ac681556f6",
-      "download_count": 12,
+      "download_count": 24,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-darwin-arm64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 17703898,
       "digest": "sha256:5b0e1371aa47000a178e8ec3786aa8c440a471f62897d9ca956cafd6a4fb837d",
-      "download_count": 10,
+      "download_count": 15,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-darwin-universal.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9216999,
       "digest": "sha256:fce72c607e2cc9bf2539747eb77802d3c888b4041c269f637d237d0d531f8242",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-darwin-x64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 8232614,
       "digest": "sha256:775150a25160021215b07f341b429852cbd2071d8ebc619604576f0439593d88",
-      "download_count": 38,
+      "download_count": 76,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-linux-arm64-musl.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 8340696,
       "digest": "sha256:41ce53534c4c9779d06d0e927a567063f23ff85e325ee891bb66245d5a75fdff",
-      "download_count": 6,
+      "download_count": 13,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-linux-arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 9172705,
       "digest": "sha256:888c356d9dc57cc5bd6f9b9785b3c04c910970ab07b1284604f15deb516bd182",
-      "download_count": 368,
+      "download_count": 799,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-linux-x64-musl.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 8863323,
       "digest": "sha256:53594d4251830db6456718fb3624945bc080bc0a47671a44dfca49f8772a0647",
-      "download_count": 36,
+      "download_count": 90,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-linux-x64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 8488635,
       "digest": "sha256:ae574705672f97ca7d5472a60ef8f6663cc242c08492d835094e62ac681556f6",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-darwin-arm64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 17703898,
       "digest": "sha256:5b0e1371aa47000a178e8ec3786aa8c440a471f62897d9ca956cafd6a4fb837d",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-darwin-universal.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 9216999,
       "digest": "sha256:fce72c607e2cc9bf2539747eb77802d3c888b4041c269f637d237d0d531f8242",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-darwin-x64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 8232614,
       "digest": "sha256:775150a25160021215b07f341b429852cbd2071d8ebc619604576f0439593d88",
-      "download_count": 4,
+      "download_count": 9,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-linux-arm64-musl.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 8340696,
       "digest": "sha256:41ce53534c4c9779d06d0e927a567063f23ff85e325ee891bb66245d5a75fdff",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-linux-arm64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 9172705,
       "digest": "sha256:888c356d9dc57cc5bd6f9b9785b3c04c910970ab07b1284604f15deb516bd182",
-      "download_count": 14,
+      "download_count": 37,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-linux-x64-musl.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 8863323,
       "digest": "sha256:53594d4251830db6456718fb3624945bc080bc0a47671a44dfca49f8772a0647",
-      "download_count": 22,
+      "download_count": 43,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-linux-x64.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 8085297,
       "digest": "sha256:bd803c596cfacfa7550e09c9fed3d6b6279ca1327ede5c3c163b4e097bedca51",
-      "download_count": 12,
+      "download_count": 35,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-windows-x64.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 8085297,
       "digest": "sha256:bd803c596cfacfa7550e09c9fed3d6b6279ca1327ede5c3c163b4e097bedca51",
-      "download_count": 30,
+      "download_count": 58,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:43Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-windows-x64.zip"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 1819,
       "digest": "sha256:5ebc4893a61d31530a536ffe9aa61f89673dc7f1b3d3f33278ae17967031ee1b",
-      "download_count": 27,
+      "download_count": 85,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:42Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/checksums.txt"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 9449,
       "digest": "sha256:5036498ce7580d3c2aeb3353374a93f5266d2eeae55772ebf78425e0c51a5266",
-      "download_count": 142,
+      "download_count": 362,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:42Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/install.sh"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 3376,
       "digest": "sha256:c2aad6af83d4f41c8bd456df9912fc9ddd06a486454ef7b6998af4d8bbd7bcc8",
-      "download_count": 208,
+      "download_count": 438,
       "created_at": "2026-12-08T16:27:42Z",
       "updated_at": "2026-12-08T16:27:42Z",
       "browser_download_url": "https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/latest.json"
