@@ -14,11 +14,11 @@ x install cc-switch-cli
 
 ## 代码洞察
 
-合计: **392,711** 行代码（覆盖前 5 种语言、共 **476** 个文件）。
+合计: **394,037** 行代码（覆盖前 5 种语言、共 **476** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 389,232 | 5,041 | 37,738 | 466 |
+| Rust | 390,558 | 5,042 | 37,828 | 466 |
 | Python | 2,385 | 15 | 304 | 4 |
 | Json | 404 | 0 | 0 | 4 |
 | Sh | 290 | 8 | 57 | 1 |
@@ -31,52 +31,52 @@ x install cc-switch-cli
 
 ## 发布
 
-- **最新版本**: `v5.12.1` (2026-12-08)
+- **最新版本**: `v5.13.0` (2026-12-10)
 - **最近提交**: 2026-12-10
 - **Release 含资产**: 19 个
 
 ## 流行度
 
-- **Star**: 5,690 · **Fork**: 401 · **开放 issue**: 356 · **贡献者**: 67
+- **Star**: 5,695 · **Fork**: 402 · **开放 issue**: 356 · **贡献者**: 67
 
 ## 累计统计
 
-- **发布数**: 73 · **已合并 PR**: 175 · **开放 PR**: 39 · **已关闭 issue**: 296 · **开放 issue**: 60 · **提交数**: 1576
+- **发布数**: 74 · **已合并 PR**: 178 · **开放 PR**: 39 · **已关闭 issue**: 308 · **开放 issue**: 48 · **提交数**: 1579
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 38 | 15 | 8 | 7 | 41 |
-| last60d | 2026-10-11 | 6 | 57 | 17 | 23 | 11 | 62 |
-| 90d | 2026-09-11 | 8 | 79 | 20 | 39 | 19 | 89 |
-| last180d | 2026-06-13 | 22 | 108 | 32 | 135 | 41 | 378 |
-| 360d | 2025-12-15 | 68 | 175 | 39 | 289 | 60 | 822 |
-| last720d | 2024-12-20 | 73 | 175 | 39 | 296 | 60 | 1576 |
+| 30d | 2026-11-11 | 4 | 41 | 15 | 11 | 4 | 44 |
+| last60d | 2026-10-12 | 7 | 55 | 17 | 27 | 7 | 65 |
+| 90d | 2026-09-12 | 9 | 80 | 20 | 45 | 13 | 92 |
+| last180d | 2026-06-14 | 23 | 111 | 32 | 143 | 32 | 381 |
+| 360d | 2025-12-16 | 69 | 178 | 39 | 301 | 48 | 825 |
+| last720d | 2024-12-21 | 74 | 178 | 39 | 308 | 48 | 1579 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [cc-switch-cli-darwin-arm64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-darwin-arm64.tar.gz) | 8.1 MiB | `native/darwin/arm64` |
-| [cc-switch-cli-darwin-universal.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-darwin-universal.tar.gz) | 16.9 MiB | `native/darwin/x64` |
-| [cc-switch-cli-darwin-x64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-darwin-x64.tar.gz) | 8.8 MiB | `native/darwin/x64` |
-| [cc-switch-cli-linux-arm64-musl.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-linux-arm64-musl.tar.gz) | 7.9 MiB | `native/linux/arm64/musl` |
-| [cc-switch-cli-linux-arm64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-linux-arm64.tar.gz) | 8.0 MiB | `native/linux/arm64` |
-| [cc-switch-cli-linux-x64-musl.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-linux-x64-musl.tar.gz) | 8.7 MiB | `native/unknown` |
-| [cc-switch-cli-linux-x64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-linux-x64.tar.gz) | 8.5 MiB | `native/unknown` |
-| [cc-switch-cli-v5.12.1-darwin-arm64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-darwin-arm64.tar.gz) | 8.1 MiB | `native/darwin/arm64` |
-| [cc-switch-cli-v5.12.1-darwin-universal.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-darwin-universal.tar.gz) | 16.9 MiB | `native/darwin/x64` |
-| [cc-switch-cli-v5.12.1-darwin-x64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-darwin-x64.tar.gz) | 8.8 MiB | `native/darwin/x64` |
-| [cc-switch-cli-v5.12.1-linux-arm64-musl.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-linux-arm64-musl.tar.gz) | 7.9 MiB | `native/linux/arm64/musl` |
-| [cc-switch-cli-v5.12.1-linux-arm64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-linux-arm64.tar.gz) | 8.0 MiB | `native/linux/arm64` |
-| [cc-switch-cli-v5.12.1-linux-x64-musl.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-linux-x64-musl.tar.gz) | 8.7 MiB | `native/unknown` |
-| [cc-switch-cli-v5.12.1-linux-x64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-linux-x64.tar.gz) | 8.5 MiB | `native/unknown` |
-| [cc-switch-cli-v5.12.1-windows-x64.zip](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-v5.12.1-windows-x64.zip) | 7.7 MiB | `native/win/x64` |
-| [cc-switch-cli-windows-x64.zip](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/cc-switch-cli-windows-x64.zip) | 7.7 MiB | `native/win/x64` |
-| [checksums.txt](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/checksums.txt) | 1.8 KiB | `other` |
-| [install.sh](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/install.sh) | 9.2 KiB | `other` |
-| [latest.json](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.12.1/latest.json) | 3.3 KiB | `other` |
+| [cc-switch-cli-darwin-arm64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-darwin-arm64.tar.gz) | 8.2 MiB | `native/darwin/arm64` |
+| [cc-switch-cli-darwin-universal.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-darwin-universal.tar.gz) | 17.1 MiB | `native/darwin/x64` |
+| [cc-switch-cli-darwin-x64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-darwin-x64.tar.gz) | 8.9 MiB | `native/darwin/x64` |
+| [cc-switch-cli-linux-arm64-musl.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-linux-arm64-musl.tar.gz) | 7.9 MiB | `native/linux/arm64/musl` |
+| [cc-switch-cli-linux-arm64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-linux-arm64.tar.gz) | 8.1 MiB | `native/linux/arm64` |
+| [cc-switch-cli-linux-x64-musl.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-linux-x64-musl.tar.gz) | 8.9 MiB | `native/unknown` |
+| [cc-switch-cli-linux-x64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-linux-x64.tar.gz) | 8.6 MiB | `native/unknown` |
+| [cc-switch-cli-v5.13.0-darwin-arm64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-v5.13.0-darwin-arm64.tar.gz) | 8.2 MiB | `native/darwin/arm64` |
+| [cc-switch-cli-v5.13.0-darwin-universal.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-v5.13.0-darwin-universal.tar.gz) | 17.1 MiB | `native/darwin/x64` |
+| [cc-switch-cli-v5.13.0-darwin-x64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-v5.13.0-darwin-x64.tar.gz) | 8.9 MiB | `native/darwin/x64` |
+| [cc-switch-cli-v5.13.0-linux-arm64-musl.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-v5.13.0-linux-arm64-musl.tar.gz) | 7.9 MiB | `native/linux/arm64/musl` |
+| [cc-switch-cli-v5.13.0-linux-arm64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-v5.13.0-linux-arm64.tar.gz) | 8.1 MiB | `native/linux/arm64` |
+| [cc-switch-cli-v5.13.0-linux-x64-musl.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-v5.13.0-linux-x64-musl.tar.gz) | 8.9 MiB | `native/unknown` |
+| [cc-switch-cli-v5.13.0-linux-x64.tar.gz](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-v5.13.0-linux-x64.tar.gz) | 8.6 MiB | `native/unknown` |
+| [cc-switch-cli-v5.13.0-windows-x64.zip](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-v5.13.0-windows-x64.zip) | 7.8 MiB | `native/win/x64` |
+| [cc-switch-cli-windows-x64.zip](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/cc-switch-cli-windows-x64.zip) | 7.8 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/checksums.txt) | 1.8 KiB | `other` |
+| [install.sh](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/install.sh) | 9.2 KiB | `other` |
+| [latest.json](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/latest.json) | 3.3 KiB | `other` |
 
 ## 改进这些数据
 
@@ -87,4 +87,4 @@ cc-switch-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T14:37:40Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:21:10Z._
