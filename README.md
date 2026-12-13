@@ -47,12 +47,12 @@ Total: **394,037** lines of code across **476** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 4 | 36 | 18 | 11 | 4 | 44 |
-| last60d | 2026-10-13 | 6 | 55 | 20 | 27 | 6 | 65 |
-| 90d | 2026-09-13 | 9 | 80 | 23 | 45 | 13 | 92 |
-| last180d | 2026-06-15 | 23 | 111 | 35 | 143 | 32 | 381 |
-| 360d | 2025-12-17 | 69 | 178 | 42 | 301 | 48 | 825 |
-| last720d | 2024-12-22 | 74 | 178 | 42 | 308 | 48 | 1579 |
+| 30d | 2026-11-13 | 4 | 36 | 18 | 11 | 4 | 40 |
+| last60d | 2026-10-14 | 6 | 55 | 19 | 27 | 6 | 62 |
+| 90d | 2026-09-14 | 9 | 80 | 23 | 43 | 13 | 87 |
+| last180d | 2026-06-16 | 23 | 111 | 35 | 142 | 32 | 365 |
+| 360d | 2025-12-18 | 69 | 178 | 42 | 301 | 48 | 825 |
+| last720d | 2024-12-23 | 74 | 178 | 42 | 308 | 48 | 1579 |
 
 ## Release assets
 
@@ -78,6 +78,15 @@ Total: **394,037** lines of code across **476** files in the top 5 languages.
 | [install.sh](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/install.sh) | 9.2 KiB | `other` |
 | [latest.json](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/latest.json) | 3.3 KiB | `other` |
 
+## Distribution status
+
+Reported by **7** distros on [repology.org](https://repology.org/project/cc-switch-cli). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `5.13.0` | ✅ latest |
+| Nix unstable | `5.11.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for cc-switch-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cc-switch-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +96,4 @@ Install metadata for cc-switch-cli lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:51:04Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:29:54Z._

@@ -47,12 +47,12 @@ x install cc-switch-cli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 4 | 36 | 18 | 11 | 4 | 44 |
-| last60d | 2026-10-13 | 6 | 55 | 20 | 27 | 6 | 65 |
-| 90d | 2026-09-13 | 9 | 80 | 23 | 45 | 13 | 92 |
-| last180d | 2026-06-15 | 23 | 111 | 35 | 143 | 32 | 381 |
-| 360d | 2025-12-17 | 69 | 178 | 42 | 301 | 48 | 825 |
-| last720d | 2024-12-22 | 74 | 178 | 42 | 308 | 48 | 1579 |
+| 30d | 2026-11-13 | 4 | 36 | 18 | 11 | 4 | 40 |
+| last60d | 2026-10-14 | 6 | 55 | 19 | 27 | 6 | 62 |
+| 90d | 2026-09-14 | 9 | 80 | 23 | 43 | 13 | 87 |
+| last180d | 2026-06-16 | 23 | 111 | 35 | 142 | 32 | 365 |
+| 360d | 2025-12-18 | 69 | 178 | 42 | 301 | 48 | 825 |
+| last720d | 2024-12-23 | 74 | 178 | 42 | 308 | 48 | 1579 |
 
 ## Release 资产
 
@@ -78,6 +78,15 @@ x install cc-switch-cli
 | [install.sh](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/install.sh) | 9.2 KiB | `other` |
 | [latest.json](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/latest.json) | 3.3 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/cc-switch-cli) 上共有 **7** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `5.13.0` | ✅ latest |
+| Nix unstable | `5.11.3` | ⚠️ outdated |
+
 ## 改进这些数据
 
 cc-switch-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `cc-switch-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +96,4 @@ cc-switch-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T14:51:05Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T13:29:55Z._
