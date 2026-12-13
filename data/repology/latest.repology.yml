@@ -2,8 +2,8 @@
   srcname: cc-switch-cli
   binname: cc-switch-cli
   visiblename: cc-switch-cli
-  version: 5.12.1
-  origversion: 5.12.1-1
+  version: 5.13.0
+  origversion: 5.13.0-1
   status: newest
   summary: Cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI
   maintainers:
@@ -37,7 +37,7 @@
 - repo: homebrew
   srcname: cc-switch-cli
   visiblename: cc-switch-cli
-  version: 5.12.1
+  version: 5.13.0
   origversion: null
   status: newest
   summary: All-in-one assistant tool for Claude Code, Codex, Gemini, OpenCode and OpenClaw
