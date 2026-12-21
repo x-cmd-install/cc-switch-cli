@@ -37,22 +37,22 @@ Total: **394,037** lines of code across **476** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,727 · **Forks**: 408 · **Open issues**: 360 · **Contributors**: 67
+- **Stars**: 5,730 · **Forks**: 408 · **Open issues**: 361 · **Contributors**: 67
 
 ## Totals (cumulative)
 
-- **Releases**: 74 · **Merged PRs**: 178 · **Open PRs**: 42 · **Closed issues**: 308 · **Open issues**: 52 · **Commits**: 1579
+- **Releases**: 74 · **Merged PRs**: 178 · **Open PRs**: 42 · **Closed issues**: 308 · **Open issues**: 53 · **Commits**: 1579
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 34 | 15 | 5 | 8 | 40 |
-| last60d | 2026-10-21 | 5 | 52 | 19 | 25 | 10 | 62 |
-| 90d | 2026-09-21 | 8 | 75 | 23 | 39 | 14 | 87 |
-| last180d | 2026-06-23 | 21 | 104 | 33 | 133 | 35 | 365 |
-| 360d | 2025-12-25 | 69 | 178 | 42 | 298 | 52 | 825 |
-| last720d | 2024-12-30 | 74 | 178 | 42 | 308 | 52 | 1579 |
+| 30d | 2026-11-21 | 3 | 34 | 14 | 5 | 9 | 32 |
+| last60d | 2026-10-22 | 5 | 49 | 19 | 23 | 11 | 55 |
+| 90d | 2026-09-22 | 8 | 75 | 23 | 39 | 15 | 87 |
+| last180d | 2026-06-24 | 21 | 104 | 33 | 133 | 36 | 335 |
+| 360d | 2025-12-26 | 69 | 178 | 42 | 298 | 53 | 825 |
+| last720d | 2024-12-31 | 74 | 178 | 42 | 308 | 53 | 1579 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for cc-switch-cli lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:59:57Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:36:43Z._
