@@ -14,11 +14,11 @@ x install cc-switch-cli
 
 ## Code insight
 
-Total: **394,037** lines of code across **476** files in the top 5 languages.
+Total: **393,953** lines of code across **476** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 390,558 | 5,042 | 37,828 | 466 |
+| Rust | 390,474 | 5,048 | 37,823 | 466 |
 | Python | 2,385 | 15 | 304 | 4 |
 | Json | 404 | 0 | 0 | 4 |
 | Sh | 290 | 8 | 57 | 1 |
@@ -32,27 +32,27 @@ Total: **394,037** lines of code across **476** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v5.13.0` (2026-12-10)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-28
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 5,751 · **Forks**: 376 · **Open issues**: 363 · **Contributors**: 67
+- **Stars**: 5,754 · **Forks**: 376 · **Open issues**: 363 · **Contributors**: 67
 
 ## Totals (cumulative)
 
-- **Releases**: 74 · **Merged PRs**: 178 · **Open PRs**: 41 · **Closed issues**: 308 · **Open issues**: 55 · **Commits**: 1579
+- **Releases**: 74 · **Merged PRs**: 180 · **Open PRs**: 41 · **Closed issues**: 309 · **Open issues**: 54 · **Commits**: 1581
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 28 | 13 | 3 | 11 | 32 |
-| last60d | 2026-10-28 | 4 | 46 | 19 | 18 | 12 | 55 |
-| 90d | 2026-09-28 | 8 | 75 | 23 | 37 | 17 | 87 |
-| last180d | 2026-06-30 | 19 | 100 | 32 | 125 | 30 | 335 |
-| 360d | 2026-01-01 | 69 | 178 | 41 | 298 | 55 | 825 |
-| last720d | 2025-01-06 | 74 | 178 | 41 | 308 | 55 | 1579 |
+| 30d | 2026-11-28 | 3 | 30 | 13 | 4 | 10 | 29 |
+| last60d | 2026-10-29 | 4 | 48 | 19 | 17 | 10 | 57 |
+| 90d | 2026-09-29 | 8 | 76 | 23 | 38 | 16 | 87 |
+| last180d | 2026-07-01 | 19 | 102 | 32 | 125 | 29 | 278 |
+| 360d | 2026-01-02 | 69 | 180 | 41 | 299 | 54 | 810 |
+| last720d | 2025-01-07 | 74 | 180 | 41 | 309 | 54 | 1581 |
 
 ## Release assets
 
@@ -78,6 +78,15 @@ Total: **394,037** lines of code across **476** files in the top 5 languages.
 | [install.sh](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/install.sh) | 9.2 KiB | `other` |
 | [latest.json](https://github.com/SaladDay/cc-switch-cli/releases/download/v5.13.0/latest.json) | 3.3 KiB | `other` |
 
+## Distribution status
+
+Reported by **10** distros on [repology.org](https://repology.org/project/cc-switch-cli). **3** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `5.13.0` | ✅ latest |
+| Nix unstable | `5.11.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for cc-switch-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cc-switch-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +96,4 @@ Install metadata for cc-switch-cli lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:45:15Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:24:19Z._
